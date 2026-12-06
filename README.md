@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,765 · **Forks**: 338 · **Open issues**: 262 · **Contributors**: 25
+- **Stars**: 8,766 · **Forks**: 338 · **Open issues**: 262 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 4 | 1 | 0 | 2 | 5 |
-| last60d | 2026-10-06 | 1 | 6 | 1 | 0 | 2 | 8 |
-| 90d | 2026-09-06 | 1 | 6 | 1 | 0 | 3 | 8 |
-| last180d | 2026-06-08 | 1 | 7 | 1 | 1 | 4 | 11 |
-| 360d | 2025-12-10 | 3 | 7 | 1 | 2 | 8 | 14 |
-| last720d | 2024-12-15 | 4 | 12 | 1 | 9 | 18 | 35 |
+| 30d | 2026-11-06 | 1 | 4 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-07 | 1 | 6 | 1 | 0 | 2 | 0 |
+| 90d | 2026-09-07 | 1 | 6 | 1 | 0 | 3 | 0 |
+| last180d | 2026-06-09 | 1 | 7 | 1 | 1 | 4 | 0 |
+| 360d | 2025-12-11 | 3 | 7 | 1 | 2 | 8 | 0 |
+| last720d | 2024-12-16 | 4 | 12 | 1 | 9 | 18 | 35 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for websocat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:16:23Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:29:07Z._
