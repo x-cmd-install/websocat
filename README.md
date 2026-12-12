@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 5 | 1 | 1 | 2 | 2 |
-| last60d | 2026-10-12 | 1 | 7 | 1 | 1 | 2 | 8 |
-| 90d | 2026-09-12 | 1 | 7 | 1 | 1 | 2 | 8 |
-| last180d | 2026-06-14 | 1 | 8 | 1 | 2 | 4 | 11 |
-| 360d | 2025-12-16 | 3 | 8 | 1 | 3 | 8 | 14 |
-| last720d | 2024-12-21 | 4 | 13 | 1 | 10 | 18 | 35 |
+| 30d | 2026-11-12 | 1 | 5 | 1 | 1 | 1 | 2 |
+| last60d | 2026-10-13 | 1 | 7 | 1 | 1 | 2 | 8 |
+| 90d | 2026-09-13 | 1 | 7 | 1 | 1 | 2 | 8 |
+| last180d | 2026-06-15 | 1 | 8 | 1 | 2 | 4 | 11 |
+| 360d | 2025-12-17 | 3 | 8 | 1 | 3 | 8 | 14 |
+| last720d | 2024-12-22 | 4 | 13 | 1 | 10 | 18 | 35 |
 
 ## Release assets
 
@@ -85,6 +85,18 @@ Lowest-scoring checks:
 | [websocat_nossl.arm-unknown-linux-musleabi](https://github.com/vi/websocat/releases/download/v1.14.2/websocat_nossl.arm-unknown-linux-musleabi) | 1.9 MiB | `native/linux/arm/musl` |
 | [websocat_nossl.i686-unknown-linux-musl](https://github.com/vi/websocat/releases/download/v1.14.2/websocat_nossl.i686-unknown-linux-musl) | 2.0 MiB | `native/linux/x86/musl` |
 
+## Distribution status
+
+Reported by **36** distros on [repology.org](https://repology.org/project/websocat). **9** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.14.1` | ⚠️ outdated |
+| Homebrew | `1.14.2` | ✅ latest |
+| Nix unstable | `1.14.2` | ✅ latest |
+| Void | `1.14.1` | ⚠️ outdated |
+| Alpine edge | `1.14.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for websocat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `websocat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +106,4 @@ Install metadata for websocat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:58:01Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:09:23Z._
