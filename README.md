@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,781 · **Forks**: 336 · **Open issues**: 263 · **Contributors**: 25
+- **Stars**: 8,783 · **Forks**: 335 · **Open issues**: 263 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 37 · **Open PRs**: 8 · **Closed issues**: 113 · **Open issues**: 150 · **Commits**: 767
+- **Releases**: 29 · **Merged PRs**: 38 · **Open PRs**: 8 · **Closed issues**: 113 · **Open issues**: 150 · **Commits**: 767
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 3 | 1 | 1 | 1 | 1 |
-| last60d | 2026-10-20 | 1 | 8 | 1 | 1 | 2 | 8 |
-| 90d | 2026-09-20 | 1 | 8 | 1 | 1 | 2 | 8 |
-| last180d | 2026-06-22 | 1 | 9 | 1 | 2 | 4 | 11 |
-| 360d | 2025-12-24 | 3 | 9 | 1 | 3 | 7 | 14 |
-| last720d | 2024-12-29 | 4 | 14 | 1 | 10 | 18 | 35 |
+| 30d | 2026-11-20 | 0 | 4 | 1 | 1 | 1 | 1 |
+| last60d | 2026-10-21 | 1 | 9 | 1 | 1 | 2 | 8 |
+| 90d | 2026-09-21 | 1 | 9 | 1 | 1 | 2 | 8 |
+| last180d | 2026-06-23 | 1 | 10 | 1 | 2 | 4 | 11 |
+| 360d | 2025-12-25 | 3 | 10 | 1 | 3 | 7 | 14 |
+| last720d | 2024-12-30 | 4 | 15 | 1 | 10 | 18 | 35 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for websocat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:35:29Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:31Z._
