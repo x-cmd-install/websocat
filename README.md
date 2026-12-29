@@ -14,11 +14,11 @@ x install websocat
 
 ## Code insight
 
-Total: **10,784** lines of code across **50** files in the top 5 languages.
+Total: **10,810** lines of code across **50** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 10,467 | 184 | 1,153 | 41 |
+| Rust | 10,493 | 184 | 1,150 | 41 |
 | Sh | 219 | 3 | 28 | 3 |
 | Toml | 80 | 13 | 13 | 1 |
 | Dockerfile | 18 | 2 | 9 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.14.2` (2026-11-12)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 8,790 · **Forks**: 339 · **Open issues**: 263 · **Contributors**: 26
+- **Stars**: 8,795 · **Forks**: 340 · **Open issues**: 263 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 41 · **Open PRs**: 9 · **Closed issues**: 113 · **Open issues**: 150 · **Commits**: 771
+- **Releases**: 29 · **Merged PRs**: 42 · **Open PRs**: 9 · **Closed issues**: 113 · **Open issues**: 150 · **Commits**: 773
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 6 | 1 | 1 | 0 | 2 |
-| last60d | 2026-10-29 | 1 | 10 | 2 | 1 | 2 | 7 |
-| 90d | 2026-09-29 | 1 | 12 | 2 | 1 | 2 | 10 |
-| last180d | 2026-07-01 | 1 | 13 | 2 | 2 | 4 | 13 |
-| 360d | 2026-01-02 | 1 | 13 | 2 | 3 | 7 | 13 |
-| last720d | 2025-01-07 | 4 | 18 | 2 | 10 | 18 | 39 |
+| 30d | 2026-11-29 | 0 | 7 | 1 | 1 | 0 | 3 |
+| last60d | 2026-10-30 | 1 | 11 | 2 | 1 | 2 | 8 |
+| 90d | 2026-09-30 | 1 | 13 | 2 | 1 | 2 | 11 |
+| last180d | 2026-07-02 | 1 | 14 | 2 | 2 | 4 | 14 |
+| 360d | 2026-01-03 | 1 | 14 | 2 | 3 | 7 | 14 |
+| last720d | 2025-01-08 | 4 | 19 | 2 | 10 | 18 | 41 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for websocat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:11:30Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:33:35Z._
