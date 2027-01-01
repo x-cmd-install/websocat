@@ -1,12 +1,22 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: ptxdist
+  srcname: websocat
+  visiblename: websocat
+  version: 1.14.1
+  origversion: null
+  status: outdated
+  licenses:
+    - MIT AND unknown
+- repo: alpine_3_18
+  subrepo: community
   srcname: websocat
   binname: websocat
   visiblename: websocat
-  version: 1.14.1
-  origversion: 1.14.1-4
+  version: 1.11.0
+  origversion: 1.11.0-r0
   status: outdated
-  summary: Command-line client for web sockets, like netcat/curl/socat for ws://
+  summary: Netcat, curl and socat for WebSockets
+  maintainers:
+    - oliver@schinagl.nl
   licenses:
     - MIT
 - repo: alpine_3_19
@@ -29,30 +39,6 @@
   visiblename: websocat
   version: 1.13.0
   origversion: 1.13.0-r0
-  status: outdated
-  summary: Netcat, curl and socat for WebSockets
-  maintainers:
-    - oliver@schinagl.nl
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: websocat
-  binname: websocat
-  visiblename: websocat
-  version: 1.14.1
-  origversion: 1.14.1-4
-  status: outdated
-  summary: Command-line client for web sockets, like netcat/curl/socat for ws://
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: websocat
-  binname: websocat
-  visiblename: websocat
-  version: 1.11.0
-  origversion: 1.11.0-r0
   status: outdated
   summary: Netcat, curl and socat for WebSockets
   maintainers:
@@ -158,9 +144,9 @@
   srcname: websocat
   binname: websocat
   visiblename: websocat
-  version: 1.14.1
-  origversion: 1.14.1-4
-  status: outdated
+  version: 1.14.2
+  origversion: 1.14.2-1
+  status: newest
   summary: Command-line client for web sockets, like netcat/curl/socat for ws://
   licenses:
     - MIT
@@ -209,18 +195,6 @@
     - osa@freebsd.org
   categories:
     - www
-- repo: nix_stable_26_11
-  srcname: websocat
-  visiblename: websocat
-  version: 1.14.2
-  origversion: null
-  status: newest
-  summary: Command-line client for WebSockets (like netcat/socat)
-  maintainers:
-    - aseipp@pobox.com
-    - kybe@kybe.xyz
-  licenses:
-    - MIT
 - repo: gentoo
   srcname: net-misc/websocat
   visiblename: net-misc/websocat
@@ -330,6 +304,28 @@
   summary: Command-line client for web sockets, like netcat/curl/socat for ws://
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: websocat
+  binname: websocat
+  visiblename: websocat
+  version: 1.14.1
+  origversion: 1.14.1-4
+  status: outdated
+  summary: Command-line client for web sockets, like netcat/curl/socat for ws://
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: websocat
+  binname: websocat
+  visiblename: websocat
+  version: 1.14.1
+  origversion: 1.14.1-4
+  status: outdated
+  summary: Command-line client for web sockets, like netcat/curl/socat for ws://
+  licenses:
+    - MIT
 - repo: nix_stable_24_05
   srcname: websocat
   visiblename: websocat
@@ -389,6 +385,18 @@
     - aseipp@pobox.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: websocat
+  visiblename: websocat
+  version: 1.14.2
+  origversion: null
+  status: newest
+  summary: Command-line client for WebSockets (like netcat/socat)
+  maintainers:
+    - aseipp@pobox.com
+    - kybe@kybe.xyz
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: websocat
   visiblename: websocat
@@ -401,14 +409,6 @@
     - kybe@kybe.xyz
   licenses:
     - MIT
-- repo: ptxdist
-  srcname: websocat
-  visiblename: websocat
-  version: 1.14.1
-  origversion: null
-  status: outdated
-  licenses:
-    - MIT AND unknown
 - repo: scoop
   subrepo: main
   binname: websocat
