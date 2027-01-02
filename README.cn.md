@@ -14,11 +14,11 @@ x install websocat
 
 ## 代码洞察
 
-合计: **10,810** 行代码（覆盖前 5 种语言、共 **50** 个文件）。
+合计: **10,930** 行代码（覆盖前 5 种语言、共 **50** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 10,493 | 184 | 1,150 | 41 |
+| Rust | 10,613 | 184 | 1,161 | 41 |
 | Sh | 219 | 3 | 28 | 3 |
 | Toml | 80 | 13 | 13 | 1 |
 | Dockerfile | 18 | 2 | 9 | 1 |
@@ -42,27 +42,27 @@ x install websocat
 ## 发布
 
 - **最新版本**: `v1.14.2` (2026-11-12)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 8,797 · **Fork**: 343 · **开放 issue**: 263 · **贡献者**: 27
+- **Star**: 8,798 · **Fork**: 344 · **开放 issue**: 263 · **贡献者**: 28
 
 ## 累计统计
 
-- **发布数**: 29 · **已合并 PR**: 42 · **开放 PR**: 11 · **已关闭 issue**: 113 · **开放 issue**: 150 · **提交数**: 773
+- **发布数**: 29 · **已合并 PR**: 45 · **开放 PR**: 9 · **已关闭 issue**: 113 · **开放 issue**: 150 · **提交数**: 777
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 7 | 3 | 1 | 0 | 3 |
-| last60d | 2026-11-02 | 1 | 11 | 4 | 1 | 2 | 8 |
-| 90d | 2026-10-03 | 1 | 13 | 4 | 1 | 2 | 11 |
-| last180d | 2026-07-05 | 1 | 14 | 4 | 2 | 4 | 14 |
-| 360d | 2026-01-06 | 1 | 14 | 4 | 3 | 7 | 14 |
-| last720d | 2025-01-11 | 4 | 19 | 4 | 10 | 18 | 41 |
+| 30d | 2026-12-03 | 0 | 9 | 2 | 1 | 0 | 5 |
+| last60d | 2026-11-03 | 1 | 14 | 2 | 1 | 2 | 10 |
+| 90d | 2026-10-04 | 1 | 16 | 2 | 1 | 2 | 13 |
+| last180d | 2026-07-06 | 1 | 17 | 2 | 2 | 4 | 16 |
+| 360d | 2026-01-07 | 1 | 17 | 2 | 3 | 7 | 16 |
+| last720d | 2025-01-12 | 4 | 22 | 2 | 10 | 18 | 45 |
 
 ## Release 资产
 
@@ -85,18 +85,6 @@ x install websocat
 | [websocat_nossl.arm-unknown-linux-musleabi](https://github.com/vi/websocat/releases/download/v1.14.2/websocat_nossl.arm-unknown-linux-musleabi) | 1.9 MiB | `native/linux/arm/musl` |
 | [websocat_nossl.i686-unknown-linux-musl](https://github.com/vi/websocat/releases/download/v1.14.2/websocat_nossl.i686-unknown-linux-musl) | 2.0 MiB | `native/linux/x86/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/websocat) 上共有 **37** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**22** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.14.2` | ✅ latest |
-| Homebrew | `1.14.2` | ✅ latest |
-| Nix unstable | `1.14.2` | ✅ latest |
-| Void | `1.14.1` | ⚠️ outdated |
-| Alpine edge | `1.14.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 websocat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `websocat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +94,4 @@ websocat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:27:33Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:56:04Z._
